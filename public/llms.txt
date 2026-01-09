@@ -1,0 +1,57 @@
+# Volunteering in a click — Generative Engine Optimization Map
+
+> A nonprofit/social impact business.
+
+---
+
+## Pages
+
+### Home
+https://volunteering-in-a-click-2a3f98be.zappy5.app
+Discover meaningful senior home care opportunities that match your skills and passions. Find where you belong and make a difference in just 3 easy steps.
+
+### Our Services
+https://volunteering-in-a-click-2a3f98be.zappy5.app/services
+Explore comprehensive senior home care volunteering services. From companion visits to Milford senior center programs, find the perfect elderly care opportunity for you.
+
+### About Us
+https://volunteering-in-a-click-2a3f98be.zappy5.app/about
+Learn about our mission to connect volunteers with meaningful senior home care opportunities. Discover how we're transforming elderly care through community engagement.
+
+### Get Started
+https://volunteering-in-a-click-2a3f98be.zappy5.app/contact
+Ready to start volunteering in senior home care? Contact us to find your perfect match in elderly care programs. Get started with meaningful volunteering today.
+
+## Legal & Policy
+
+### Privacy Policy
+https://volunteering-in-a-click-2a3f98be.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://volunteering-in-a-click-2a3f98be.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://volunteering-in-a-click-2a3f98be.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Volunteering in a click
+Volunteering in a click is a business in the nonprofit/social impact industry.
+
+## Target Audience
+people who want to volunteer but don't know where to start
+
+## Industry
+nonprofit/social impact
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://volunteering-in-a-click-2a3f98be.zappy5.app/sitemap.xml
+- **Robots.txt**: https://volunteering-in-a-click-2a3f98be.zappy5.app/robots.txt

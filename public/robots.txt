@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://volunteering-in-a-click-2a3f98be.zappy5.app/sitemap.xml
